@@ -3,28 +3,28 @@
 class Pw < Formula
   desc "CLI for the Popcorn Web web application framework"
   homepage "https://github.com/shibukawa/popcornweb"
-  version "0.5.16"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shibukawa/popcornweb/releases/download/v0.5.16/pw_0.5.16_darwin_arm64.tar.gz"
-      sha256 "41fa18a8c55e7398e3778d7eaf67a6370226f008407d73b75cecfb8923055ce6"
+      url "https://github.com/shibukawa/popcornweb/releases/download/v0.6.0/pw_0.6.0_darwin_arm64.tar.gz"
+      sha256 "96005d8560ba9a85a5dd6c713aa8956152106f0ce12a281af94e29fd829786e8"
     end
     on_intel do
-      url "https://github.com/shibukawa/popcornweb/releases/download/v0.5.16/pw_0.5.16_darwin_amd64.tar.gz"
-      sha256 "cc78b263d893a9629780b6d3717956b7d9cf3c41f5662c98cd416c3ac09d3e0e"
+      url "https://github.com/shibukawa/popcornweb/releases/download/v0.6.0/pw_0.6.0_darwin_amd64.tar.gz"
+      sha256 "0d7de89ca219349cdf548a87d4c0e94c102eeeabef63dcd826470215b061d7c8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shibukawa/popcornweb/releases/download/v0.5.16/pw_0.5.16_linux_arm64.tar.gz"
-      sha256 "e6c9f1e55874850da740f93f97e542a5f8407a4ab5c89dc1a116c92d0955f66c"
+      url "https://github.com/shibukawa/popcornweb/releases/download/v0.6.0/pw_0.6.0_linux_arm64.tar.gz"
+      sha256 "221d812135ae81ae7ae08ca5071113a3cdb66472de284fa8dd0988e19e4cddbe"
     end
     on_intel do
-      url "https://github.com/shibukawa/popcornweb/releases/download/v0.5.16/pw_0.5.16_linux_amd64.tar.gz"
-      sha256 "b59e2d1e70fa95e30757815ec7b021fc2caea59668e471a1d29ecce7258af027"
+      url "https://github.com/shibukawa/popcornweb/releases/download/v0.6.0/pw_0.6.0_linux_amd64.tar.gz"
+      sha256 "a5a26e1d01708bab3e5c82fc2f2edeaf31272df7b9958a011d487cb2757fbdae"
     end
   end
 
